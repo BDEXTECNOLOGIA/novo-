@@ -1,0 +1,1 @@
+// Este arquivo contém funções auxiliares que são usadas em várias partes do projeto.
